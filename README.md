@@ -1,12 +1,8 @@
 
-<div align="center">
-  <img src="./banner.png" width="100%" alt="KAZL0Z Cybersecurity Neon Banner" />
-</div>
+<img src="./KAZL0Z%20Cybersecurity%20Neon%20Banner.png" width="100%" alt="KAZL0Z Cybersecurity Banner" />
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,100:00D9FF&height=200&section=header&text=KAZL0Z&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%7C%20TECHNOLOGY&descAlignY=60&descSize=18" width="100%" />
-
+<img src="./logo.png" width="120" alt="KAZL0Z Logo" />
 # Hi, I'm Kazl0z 👋
 
 ### Cybersecurity Intern | Aspiring Security Professional
